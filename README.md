@@ -30,6 +30,19 @@ This report documents a SOC Tier 1 network forensic investigation of a **NetSupp
 
 ---
 
+## Evidence & Screenshots
+
+### 1. NetSupport RAT C2 Traffic & MAC Address
+![C2 Traffic](1_c2_traffic.png)
+
+### 2. Compromised Host Name (Kerberos)
+![Host Name](2_hostname.png)
+
+### 3. Compromised User Account (Kerberos)
+![User Account](3_hostname.png)
+
+---
+
 ## Indicators of Compromise (IoCs)
 * **C2 Server:** `93.152.209[.]36:443`
 * **C2 URI Pattern:** `POST /fakeurl.htm`
